@@ -1,0 +1,186 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #F5F7FA;
+    color: #1E293B;
+    line-height: 1.6;
+}
+
+header {
+    background: #FFFFFF;
+    min-height: 75px;
+    padding: 15px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #E5E7EB;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+}
+
+.logo {
+    color: #2563EB;
+    font-size: 27px;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #64748B;
+    font-size: 14px;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+nav a:hover,
+nav a.active {
+    color: #2563EB;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 55px auto;
+    padding: 0 25px;
+}
+
+h1 {
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: #1E293B;
+}
+
+h2 {
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+p {
+    color: #64748B;
+    line-height: 1.7;
+}
+
+.card {
+    background: #FFFFFF;
+    padding: 38px;
+    border-radius: 14px;
+    border: 1px solid #E5E7EB;
+    box-shadow: 0 5px 20px rgba(15,23,42,0.04);
+    margin-top: 30px;
+}
+
+.info {
+    margin: 22px 0;
+    padding: 20px;
+    background: #F8FAFC;
+    border: 1px solid #E5E7EB;
+    border-radius: 9px;
+}
+
+.info p {
+    margin: 5px 0;
+}
+
+button {
+    background: #2563EB;
+    color: #FFFFFF;
+    border: none;
+    padding: 14px 26px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 600;
+    margin-top: 20px;
+    transition: background 0.2s, transform 0.2s;
+}
+
+button:hover {
+    background: #1D4ED8;
+    transform: translateY(-1px);
+}
+
+.hidden {
+    display: none;
+}
+
+.upload-box {
+    border: 2px dashed #93B4F5;
+    border-radius: 12px;
+    padding: 50px 20px;
+    text-align: center;
+    margin: 28px 0;
+    background: #F8FAFF;
+}
+
+.upload-box h2 {
+    color: #2563EB;
+    font-size: 35px;
+}
+
+.upload-box input {
+    margin: 18px 0;
+    max-width: 100%;
+}
+
+#fileDetails {
+    color: #2563EB;
+    font-weight: 600;
+}
+
+#message {
+    color: #DC2626;
+    margin-top: 12px;
+}
+
+.success {
+    text-align: center;
+    padding: 50px 35px;
+}
+
+.success-icon {
+    font-size: 58px;
+    color: #16A34A;
+    margin-bottom: 15px;
+}
+
+.success .info {
+    text-align: left;
+    max-width: 600px;
+    margin: 30px auto;
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .container {
+        margin: 30px auto;
+        padding: 0 15px;
+    }
+
+    .card {
+        padding: 22px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+}

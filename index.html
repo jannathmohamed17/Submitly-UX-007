@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Submitly | Assessment Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">Submitly.</div>
+    <nav>
+        <a href="#" class="active">Dashboard</a>
+        <a href="#">My Assignments</a>
+        <a href="#">Profile</a>
+    </nav>
+</header>
+
+<main class="container">
+
+    <!-- SCREEN 1: TASK DETAILS -->
+    <section id="taskScreen">
+        <h1>Welcome to Submitly</h1>
+        <p>Manage and submit your assignments easily.</p>
+
+        <div class="card">
+            <p>ASSIGNMENT DETAILS</p>
+            <h2>UI/UX Development</h2>
+            <p>Task ID: UX-007</p>
+
+            <div class="info">
+                <p><strong>Description</strong></p>
+                <p>Design and develop a user-friendly assessment submission portal with a clear and simple submission process.</p>
+            </div>
+
+            <div class="info">
+                <p><strong>Deadline:</strong> 13 December 2026, 11:59 PM</p>
+                <p><strong>Priority:</strong> High</p>
+                <p><strong>Submission Format:</strong> PDF, PPTX or ZIP</p>
+                <p><strong>Maximum File Size:</strong> 25 MB</p>
+            </div>
+
+            <button id="continueButton">Continue to Upload →</button>
+        </div>
+    </section>
+
+    <!-- SCREEN 2: FILE UPLOAD -->
+    <section id="uploadScreen" class="hidden">
+        <h1>Upload Your Assignment</h1>
+        <p>Choose your completed assignment file below.</p>
+
+        <div class="card">
+            <h2>Submit Your Work</h2>
+            <p>Upload your assignment in PDF, PPTX or ZIP format.</p>
+
+            <div class="upload-box">
+                <h2>↑</h2>
+                <p>Choose a file from your device</p>
+                <input type="file" id="fileInput" accept=".pdf,.pptx,.zip">
+                <p>Accepted formats: PDF, PPTX, ZIP</p>
+                <p>Maximum size: 25 MB</p>
+            </div>
+
+            <p id="fileDetails"></p>
+            <p id="message" role="alert"></p>
+
+            <button id="submitButton">Submit Assignment</button>
+        </div>
+    </section>
+
+    <!-- SCREEN 3: SUBMISSION CONFIRMATION -->
+    <section id="confirmationScreen" class="hidden">
+        <div class="card success">
+            <div class="success-icon">✓</div>
+            <h1>Submission Successful!</h1>
+            <p>Your assignment has been submitted successfully.</p>
+
+            <div class="info">
+                <p><strong>Reference ID:</strong> SUB-2026-007</p>
+                <p><strong>Submitted File:</strong> <span id="submittedFile"></span></p>
+                <p><strong>Submission Date:</strong> <span id="submissionDate"></span></p>
+            </div>
+
+            <button id="backButton">Back to Dashboard</button>
+        </div>
+    </section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
